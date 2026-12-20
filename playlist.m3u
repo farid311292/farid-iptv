@@ -1,9 +1,23 @@
 #EXTM3U
-# Farid IPTV - Combined Playlist
+
+# --- HINDI ---
+#EXTINF:-1 group-title="Hindi",DD National
+https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8
+
+#EXTINF:-1 group-title="Hindi",DD News
+https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8
 
 # --- BANGLA ---
-# --- HINDI ---
+# বাংলা চ্যানেলের অনুমোদিত সরাসরি স্ট্রিম যোগ করা হবে
+
 # --- MOVIES ---
+# অনুমোদিত স্ট্রিম যোগ করা হবে
+
 # --- CARTOON ---
+# অনুমোদিত স্ট্রিম যোগ করা হবে
+
 # --- SPORTS ---
+# অনুমোদিত স্ট্রিম যোগ করা হবে
+
 # --- ENTERTAINMENT ---
+# অনুমোদিত স্ট্রিম যোগ করা হবে
