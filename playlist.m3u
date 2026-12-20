@@ -1,14 +1,22 @@
 #EXTM3U
 
+# --- BANGLA ---
+#EXTINF:-1 group-title="Bangla",ABP Ananda
+https://d214ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+
 # --- HINDI ---
 #EXTINF:-1 group-title="Hindi",DD National
 https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8
-
 #EXTINF:-1 group-title="Hindi",DD News
 https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8
+#EXTINF:-1 group-title="Hindi",ABP News
+https://abplivetv.akamaized.net/hls/live/2043010/hindi/master.m3u8
+#EXTINF:-1 group-title="Hindi",NDTV India
+https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
 
-# --- BANGLA ---
-# বাংলা চ্যানেলের অনুমোদিত সরাসরি স্ট্রিম যোগ করা হবে
+# --- SPORTS ---
+#EXTINF:-1 group-title="Sports",DD Sports
+https://mumt07.tangotv.in/zHjX90FlDDSPORTS/index.m3u8
 
 # --- MOVIES ---
 # অনুমোদিত স্ট্রিম যোগ করা হবে
@@ -16,21 +24,5 @@ https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8
 # --- CARTOON ---
 # অনুমোদিত স্ট্রিম যোগ করা হবে
 
-# --- SPORTS ---
-# অনুমোদিত স্ট্রিম যোগ করা হবে
-
 # --- ENTERTAINMENT ---
 # অনুমোদিত স্ট্রিম যোগ করা হবে
-# --- BANGLA ---
-#EXTINF:-1 group-title="Bangla",ABP Ananda
-https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
-
-# --- HINDI ---
-#EXTINF:-1 group-title="Hindi",ABP News
-https://abplivetv.akamaized.net/hls/live/2043010/hindi/master.m3u8
-
-#EXTINF:-1 group-title="Hindi",NDTV India
-https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-# --- SPORTS ---
-#EXTINF:-1 group-title="Sports",DD Sports
-https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
