@@ -1,71 +1,72 @@
+
 #EXTM3U
 
 # --- BANGLA NEWS ---
+
 #EXTINF:-1 group-title="Bangla",ABP Ananda
 https://d21dargy3ers4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+
 #EXTINF:-1 group-title="Bangla",DBC News
 http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Channel 24
 https://example.com/bangla/channel24/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Somoy TV
 https://example.com/bangla/somoytv/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Jamuna TV
 https://example.com/bangla/jamunatv/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Ekattor TV
 https://example.com/bangla/ekattortv/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Independent TV
 https://example.com/bangla/independenttv/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",ATN News
 https://example.com/bangla/atnnews/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",News24
 https://example.com/bangla/news24/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Ekhon TV
 https://example.com/bangla/ekhontv/index.m3u8
-#EXTINF:-1 group-title="Bangla",24 Ghanta (Zee 24 Ghanta)
-https://example.com/bangla/zee24ghanta/index.m3u8
-#EXTINF:-1 group-title="Bangla",Calcutta News
-https://example.com/bangla/calcuttanews/index.m3u8
 
-# --- BANGLA ENTERTAINMENT & GENERAL ---
-#EXTINF:-1 group-title="Bangla",BTV National
-https://example.com/bangla/btv/index.m3u8
+#EXTINF:-1 group-title="Bangla",Zee 24 Ghanta
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24ghanta/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f386957b-dfda-4779-8dd8-f525e37d92ab/main.m3u8
+
+#EXTINF:-1 group-title="Bangla",Calcutta News
+https://d1msejlow1t3l4.cloudfront.net/fta/calcuttanews/playlist.m3u8
+
+# --- MORE BANGLA CHANNELS ---
+
+#EXTINF:-1 group-title="Bangla",ATN Bangla
+https://tvsen5.aynaott.com/atnbangla/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Bangla Vision
-https://example.com/bangla/banglavision/index.m3u8
-#EXTINF:-1 group-title="Bangla",NTV
-https://example.com/bangla/ntv/index.m3u8
+https://tvsen5.aynaott.com/banglavision/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:-1 group-title="Bangla",Channel 1
-https://tvsen6.aynsott.com/channeli/index.m3u8
-#EXTINF:-1 group-title="Bangla",Channel i
-https://example.com/bangla/channeli/index.m3u8
-#EXTINF:-1 group-title="Bangla",RTV
-https://example.com/bangla/rtv/index.m3u8
-#EXTINF:-1 group-title="Bangla",ATN Bangla
-https://example.com/bangla/atnbangla/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",Maasranga TV
-https://example.com/bangla/maasranga/index.m3u8
-#EXTINF:-1 group-title="Bangla",Nagorik TV
-https://example.com/bangla/nagoriktv/index.m3u8
-#EXTINF:-1 group-title="Bangla",Gtv (Gazi TV)
-https://example.com/bangla/gtv/index.m3u8
-#EXTINF:-1 group-title="Bangla",Deepto TV
-https://example.com/bangla/deeptotv/index.m3u8
-#EXTINF:-1 group-title="Bangla",Asian TV
-https://example.com/bangla/asiantv/index.m3u8
-#EXTINF:-1 group-title="Bangla",Mohona TV
-https://example.com/bangla/mohonatv/index.m3u8
+https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+
+#EXTINF:-1 group-title="Bangla",NTV
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+
+#EXTINF:-1 group-title="Bangla",RTV
+http://tvsen5.aynascope.net/RtvHD/index.m3u8
+
 #EXTINF:-1 group-title="Bangla",My TV
-https://example.com/bangla/mytv/index.m3u8
-#EXTINF:-1 group-title="Bangla",Star Jalsha
-https://example.com/bangla/starjalsha/index.m3u8
-#EXTINF:-1 group-title="Bangla",Zee Bangla
-https://example.com/bangla/zeebangla/index.m3u8
-#EXTINF:-1 group-title="Bangla",Colors Bangla
-https://example.com/bangla/colorsbangla/index.m3u8
-#EXTINF:-1 group-title="Bangla",Sun Bangla
-https://example.com/bangla/sunbangla/index.m3u8
-#EXTINF:-1 group-title="Bangla",Akash Aath
-https://example.com/bangla/akashaath/index.m3u8
-#EXTINF:-1 group-title="Bangla",Ruposhi Bangla
-https://example.com/bangla/ruposhibangla/index.m3u8
+https://app.ncare.live/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
+
+#EXTINF:-1 group-title="Bangla",Asian TV
+http://103.229.254.25:7001/play/a063/index.m3u8
+
+#EXTINF:-1 group-title="Bangla",SA TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1720/output/index.m3u8
+
+#EXTINF:-1 group-title="Bangla",BTV HD
+https://www.btvlive.gov.bd/live/37f2df30-3edf-42f3-a2ee-6185002c841c/BD/355ba051-9a60-48aa-adcf-5a6c64da8c5c/index.m3u8
